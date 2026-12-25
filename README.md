@@ -1,5 +1,7 @@
 # Cubic dimension dependence in coordinate hit-and-run is sharp
 
+Zenodo: [doi:10.5281/zenodo.24520695](https://doi.org/10.5281/zenodo.24520695) (all versions).
+
 Yitzchak Shmalo, 25 November 2026.
 
 Kook and Vempala (arXiv:2608.16878, Theorem 1.1) proved that for every convex body K in R^n containing a unit ball, the spectral gap of coordinate hit-and-run is at least c / (n^3 C_PI), where C_PI is the Poincaré constant of the uniform distribution on K. The resulting mixing bound of O(n^3 C_PI log(M/eps)) steps from a start at chi-square divergence M is, in their words, "conjectured to be asymptotically tight". The paper shows that the factor n^3 cannot be lowered.
